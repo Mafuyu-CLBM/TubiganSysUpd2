@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #102D59;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.template.AboutUsController">
+
+    <!-- BACKGROUND -->
+    <ImageView fitHeight="670.0" fitWidth="800.0" preserveRatio="false" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="6.0" AnchorPane.topAnchor="0">
+
+        <image>
+            <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/BG.png" />
+        </image>
+
+    </ImageView>
+
+    <!-- DARK OVERLAY -->
+    <AnchorPane layoutY="-6.0" style="-fx-background-color: rgba(10,35,75,0.45);" AnchorPane.bottomAnchor="6.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="-6.0">
+
+        <children>
+
+            <!-- WATER GALLON IMAGE -->
+            <ImageView fitHeight="594.0" fitWidth="613.0" layoutX="388.0" layoutY="76.0" preserveRatio="true">
+
+                <image>
+                    <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/GALLON.png" />
+                </image>
+
+            </ImageView>
+
+            <!-- PROFILE AND LOGOUT -->
+            <VBox alignment="TOP_CENTER" layoutX="680.0" layoutY="26.0" prefHeight="67.0" prefWidth="95.0" spacing="5.0">
+
+                <children>
+
+                    <ImageView fx:id="profileImage" accessibleRole="BUTTON" fitHeight="30.0" fitWidth="45.0" nodeOrientation="RIGHT_TO_LEFT" onMouseClicked="#toggleLogout" pickOnBounds="true" preserveRatio="true">
+
+                        <image>
+                            <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/ACCOUNT.png" />
+                        </image>
+
+                    </ImageView>
+
+                    <Button fx:id="logoutButton" alignment="CENTER" managed="false" mnemonicParsing="false" onAction="#handleLogout" prefHeight="28.0" prefWidth="76.0" text="Log out" visible="false" />
+
+                </children>
+
+            </VBox>
+
+            <!-- NAVIGATION -->
+            <HBox alignment="CENTER" layoutX="282.0" layoutY="26.0" prefHeight="34.0" prefWidth="418.0" spacing="20.0">
+
+                <children>
+
+                    <Button onAction="#goHome" style="-fx-background-color: transparent;                                    -fx-text-fill: white;                                    -fx-font-size: 14px;                                    -fx-cursor: hand;">
+
+                        <font>
+                            <Font name="System Bold" size="12.0" />
+                        </font>
+
+                        <text>Home</text>
+                    </Button>
+                    <Button onAction="#openCustomerDashboard" prefHeight="30.0" prefWidth="61.0" style="-fx-background-color: transparent;                        -fx-text-fill: white;                        -fx-font-size: 14px;                        -fx-cursor: hand;" text="Orders">
+                        <font>
+                            <Font name="System Bold" size="12.0" />
+                        </font>
+                    </Button>
+                    <Button onAction="#goAbout" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 14px; -fx-cursor: hand; -fx-font-weight: bold;" text="About Us" />
+
+                    <Button onAction="#goContact" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 14px; -fx-cursor: hand;" text="Contact Us" />
+
+                    <Button onAction="#openCustomerAccount" style="-fx-background-color: transparent;                                    -fx-text-fill: white;                                    -fx-font-size: 14px;                                    -fx-cursor: hand;" text="Customer Account" />
+
+                </children>
+
+            </HBox>
+
+            <!-- MAIN CONTENT -->
+            <VBox layoutX="61.0" layoutY="162.0" prefHeight="268.0" prefWidth="430.0" spacing="5.0">
+                <children>
+                    <Label prefHeight="61.0" prefWidth="223.0" style="-fx-font-size: 34px; -fx-font-weight: bold; -fx-text-fill: white;" text="About Us" />
+                    <Label prefHeight="228.0" prefWidth="412.0" style="-fx-text-fill: white; -fx-font-size: 16px;" text="Tubigan System is a convenient and reliable water delivery service designed to bring clean and fresh drinking water for the people. We are committed to making water accessible and hassle-free for every customer through easy ordering, timely deliveries, and dependable service. Our goal is to keep every home and business hydrated with convenience and care." wrapText="true" />
+                </children>
+            </VBox>
+
+        </children>
+
+    </AnchorPane>
+
+    <!-- LOGO -->
+    <ImageView fitHeight="70.0" fitWidth="85.0" layoutX="25.0" layoutY="12.0" preserveRatio="true">
+
+        <image>
+            <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/LOGO.png" />
+        </image>
+
+    </ImageView>
+
+</AnchorPane>

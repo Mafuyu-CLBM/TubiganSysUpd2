@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #102D59;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.template.CustomerHomeSetupController">
+
+    <!-- BACKGROUND -->
+    <ImageView fitHeight="600.0" fitWidth="800.0" preserveRatio="false" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+        <image>
+            <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/BG.png" />
+        </image>
+    </ImageView>
+
+    <!-- DARK OVERLAY -->
+    <AnchorPane style="-fx-background-color: rgba(10,35,75,0.45);" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+        <children>
+
+            <!-- WATER GALLON IMAGE -->
+            <ImageView fitHeight="594.0" fitWidth="613.0" layoutX="382.0" layoutY="70.0" preserveRatio="true">
+                <image>
+                    <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/GALLON.png" />
+                </image>
+            </ImageView>
+
+            <VBox alignment="TOP_CENTER" layoutX="680.0" layoutY="26.0" prefHeight="67.0" prefWidth="95.0" spacing="5.0">
+                <children>
+                    <ImageView fx:id="profileImage" accessibleRole="BUTTON" fitHeight="30.0" fitWidth="45.0" nodeOrientation="RIGHT_TO_LEFT" onMouseClicked="#toggleLogout" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/ACCOUNT.png" />
+                        </image>
+                    </ImageView>
+                    <Button fx:id="logoutButton" alignment="CENTER" mnemonicParsing="false" onAction="#handleLogout" onMouseClicked="#toggleLogout" prefHeight="28.0" prefWidth="76.0" text="Log out" visible="false" />
+                </children>
+            </VBox>
+
+            <!-- NAVIGATION -->
+            <HBox alignment="CENTER" layoutX="110.0" layoutY="26.0" prefHeight="34.0" prefWidth="590.0" spacing="20.0">
+
+                <Button onAction="#openOrderMain" prefHeight="30.0" prefWidth="72.0" style="-fx-background-color: transparent;                        -fx-text-fill: white;                        -fx-font-size: 14px;                        -fx-cursor: hand;" text="Home">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font></Button>
+                <Button onAction="#openCustomerDashboard" prefHeight="30.0" prefWidth="61.0" style="-fx-background-color: transparent;                        -fx-text-fill: white;                        -fx-font-size: 14px;                        -fx-cursor: hand;" text="Orders">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+
+                <Button onAction="#openAboutUs" style="-fx-background-color: transparent;                        -fx-text-fill: white;                        -fx-font-size: 14px;                        -fx-cursor: hand;" text="About Us" />
+
+                <Button onAction="#openContactUs" style="-fx-background-color: transparent;                        -fx-text-fill: white;                        -fx-font-size: 14px;                        -fx-cursor: hand;" text="Contact Us" />
+
+                <Button onAction="#openCustomerAccount" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 14px; -fx-cursor: hand; -fx-font-weight: bold;" text="Customer Account" />
+
+            </HBox>
+        </children></AnchorPane>
+
+    <!-- LOGO -->
+    <ImageView fitHeight="70" fitWidth="85" layoutX="25" layoutY="12" preserveRatio="true">
+        <image>
+            <Image url="@../../../../../../../OneDrive/Desktop/PHOTO/LOGO.png" />
+        </image>
+    </ImageView>
+
+    <!-- MAIN CONTENT -->
+    <VBox layoutX="55" layoutY="180" prefWidth="430" spacing="12">
+
+        <Label prefHeight="121.0" prefWidth="364.0" style="-fx-font-size: 34px;                       -fx-font-weight: bold;                       -fx-text-fill: white;" text="Fresh Water, Delivered&#10;to Your Doorstep." wrapText="true" />
+
+        <Label style="-fx-font-size: 12px;                       -fx-text-fill: white;" text="Order your water refills easily and have them delivered straight&#10;to your home. Simple, convenient, and reliable." wrapText="true" />
+
+        <Button onAction="#setupAccount" prefHeight="48" prefWidth="235" style="-fx-background-color: #E5E9EC;                        -fx-text-fill: #111111;                        -fx-font-size: 15px;                        -fx-font-weight: bold;                        -fx-background-radius: 10;                        -fx-border-color: #78D9F5;                        -fx-border-radius: 10;                        -fx-cursor: hand;" text="Set up account" />
+
+        <Label style="-fx-font-size: 11px;                       -fx-text-fill: white;" text="Convenient Ordering  ·  Local Water Stations  ·  Reliable Delivery" />
+
+    </VBox>
+
+</AnchorPane>
